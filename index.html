@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sheba — Sign in / Create account</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+
+  <input type="radio" name="mode" id="mode-signup" checked>
+  <input type="radio" name="mode" id="mode-signin">
+
+  <div class="scene">
+    <div class="shape shape-coral"></div>
+    <div class="shape shape-yellow"></div>
+
+    <div class="card">
+
+      <div class="color-panel">
+        <div class="logo">
+          <span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <h1 style="color: rgb(114, 96, 181);">Sheba</h1>
+        </div>
+        <div class="diamond d1"></div>
+        <div class="diamond d2"></div>
+
+        <div class="panel-copy panel-signup">
+          <h2>Welcome Back!</h2>
+          <p>To keep connected with us please login with your personal info.</p>
+          <label class="ghost-btn" for="mode-signin">Sign In</label>
+        </div>
+
+        <div class="panel-copy panel-signin">
+          <h2>Hello, Friend!</h2>
+          <p>Enter your personal details and start your journey with us.</p>
+          <label class="ghost-btn" for="mode-signup">Sign Up</label>
+        </div>
+      </div>
+
+      <form class="form-panel form-signup">
+        <h1>Create Account</h1>
+        <div class="socials">
+          <!-- <a href="#" aria-label="Sign up with Facebook">f</a> -->
+          <!-- <a href="#" aria-label="Sign up with Google">G+</a> -->
+          <!-- <a href="#" aria-label="Sign up with LinkedIn">in</a> -->
+        </div>
+        <!-- <p class="or-text">or use your email for registration:</p> -->
+
+        <div class="field">
+          <span class="icon">&#9787;</span>
+          <input type="text" placeholder="Name" required>
+        </div>
+        <div class="field">
+          <span class="icon">&#9993;</span>
+          <input type="email" placeholder="Email" required>
+        </div>
+        <div class="field">
+          <span class="icon">&#128274;</span>
+          <input type="password" placeholder="Password" required>
+        </div>
+
+        <button type="submit" class="solid-btn">Sign Up</button>
+      </form>
+
+      <form class="form-panel form-signin">
+        <h1>Sign In</h1>
+        <div class="socials">
+          <!-- <a href="#" aria-label="Sign in with Facebook">f</a> -->
+          <!-- <a href="#" aria-label="Sign in with Google">G+</a> -->
+          <!-- <a href="#" aria-label="Sign in with LinkedIn">in</a> -->
+        </div>
+        <!-- <p class="or-text">or use your account:</p> -->
+
+        <div class="field">
+          <span class="icon">&#9993;</span>
+          <input type="email" placeholder="Email" required>
+        </div>
+        <div class="field">
+          <span class="icon">&#128274;</span>
+          <input type="password" placeholder="Password" required>
+        </div>
+
+        <div class="row-between">
+          <a href="#">Forgot your password?</a>
+        </div>
+
+        <button type="submit" class="solid-btn">Sign In</button>
+      </form>
+
+    </div>
+  </div>
+
+</body>
+
+</html>
